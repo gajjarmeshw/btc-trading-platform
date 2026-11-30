@@ -35,4 +35,3 @@ A strategy-first, private, extensible, and ML-ready Bitcoin trading platform.
 - `strategies`: User strategies
 - `app/execution`: Exchange integration
 - `app/risk`: Risk management
-# btc-trading-platform
